@@ -7,7 +7,10 @@ C:\Users\gWX441205>netsh winhttp import proxy source=ie
 
     代理服务器:  proxy.huawei.com:8080
 ```
-
+## 取消代理
+```
+netsh winhttp reset proxy
+```
 
 ## 设置代理用户和密码
 ```
